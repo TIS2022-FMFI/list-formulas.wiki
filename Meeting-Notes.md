@@ -1,4 +1,5 @@
 Zápisnica 26. 9. 2022
+
 Prítomný: Všetci prítomní
 
 Plán stretnutia: 
