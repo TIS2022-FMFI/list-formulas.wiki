@@ -59,14 +59,15 @@ Dohodnutý plán na nasledujúce týždne: Cca od 10.10. - 14.10. rozbehanie lis
 # 10. 10. 2022
 Pritomný: Timotea, Pavol, Filip
 
-## Plán stretnutia:
+**Plán stretnutia:**
 * Katalog
   * status
   * Rozplánovať a rozdeliť prácu na nasl. tyzden
 * Plan na dalsi tyzden
 
-## Riešené body:
-### Katalog
+**Riešené body:**
+
+Katalog
 * Aký obsah má byť v časti 2.4 a 2.5 (obmedzenia, predpoklady a zavislosti)
   * Obmedzenie na jazyk
   * spôsob ukladania a vyhodnocovania vzorca
@@ -75,10 +76,10 @@ Pritomný: Timotea, Pavol, Filip
 
 ![image](https://user-images.githubusercontent.com/114353360/194859385-f3190785-9f40-469a-b7fc-c33572582553.png)
 
-### Plán na nasl. týždeň
+**Plán na nasl. týždeň**
 
 ![image](https://user-images.githubusercontent.com/114353360/194859624-9ec8c4d3-6f47-40e8-bb5a-2593c332f2cd.png)
 
-### Iné
+**Iné:**
 * Git branches
   * Vytvorili sa master a develop branches pre nás. Dohodli sme sa, že do nášho master sa budú dávať iba dokumentačné materiály a implementácia bude prebiehať v develop branch. Ak bude zvyšný čas na bonusovú funkcionalitu tak sa urobi ososbitná branch pre tuto feature.
