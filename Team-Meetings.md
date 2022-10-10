@@ -57,7 +57,7 @@ Dohodnutý plán na nasledujúce týždne: Cca od 10.10. - 14.10. rozbehanie lis
 
 
 # 10. 10. 2022
-Pritomný: Timotea, Pavol, Filip
+Prítomný: Timotea, Pavol, Filip
 
 **Plán stretnutia:**
 * Katalog
@@ -83,3 +83,5 @@ Katalog
 **Iné:**
 * Git branches
   * Vytvorili sa master a develop branches pre nás. Dohodli sme sa, že do nášho master sa budú dávať iba dokumentačné materiály a implementácia bude prebiehať v develop branch. Ak bude zvyšný čas na bonusovú funkcionalitu tak sa urobi ososbitná branch pre tuto feature.
+* Zápisnica zo stretnutí
+  * Dohodli sme sa, že by sme sa mohli kruhovo striedať v písani zápisnice aby to nemal stále iba jeden na starosti.
