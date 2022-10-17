@@ -88,3 +88,23 @@ Katalog
   * Vytvorili sa master a develop branches pre nás. Dohodli sme sa, že do nášho master sa budú dávať iba dokumentačné materiály a implementácia bude prebiehať v develop branch. Ak bude zvyšný čas na bonusovú funkcionalitu tak sa urobi ososbitná branch pre tuto feature.
 * Zápisnica zo stretnutí
   * Dohodli sme sa, že by sme sa mohli kruhovo striedať v písani zápisnice aby to nemal stále iba jeden na starosti.
+
+# 17.10.2022
+Prítomný: Všetci prítomni
+
+**Plán stretnutia**
+* Katalog
+* Navrh na vzorec
+* Plan na nasl. tyzdne
+
+**Riesene body:**
+* prejst si s P.P. katalog
+* opytat sa ohladom navrhu riesenia pre vzorec
+  (vyklikavacie menu aby bolo debilo-vzdorne alebo skor string [problem s validaciou pri chybe])
+* katalog by mal byt ukonceny, staci odsuhlasit P.P. a posleme Andrejovi
+* otazky na P.P. 
+
+**Plán na nasl. týždeň**
+![image](https://user-images.githubusercontent.com/114353360/196174988-56a2381d-9186-4e56-9a65-1eb63e19a393.png)
+
+
