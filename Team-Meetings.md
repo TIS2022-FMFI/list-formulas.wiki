@@ -89,6 +89,9 @@ Katalog
 * Zápisnica zo stretnutí
   * Dohodli sme sa, že by sme sa mohli kruhovo striedať v písani zápisnice aby to nemal stále iba jeden na starosti.
 
+
+***
+
 # 17.10.2022
 Prítomný: Všetci prítomni
 
@@ -108,6 +111,9 @@ Prítomný: Všetci prítomni
 
 ![image](https://user-images.githubusercontent.com/114353360/196174988-56a2381d-9186-4e56-9a65-1eb63e19a393.png)
 
+***
+
+
 # 24.10.2022
 Prítomný:
 
@@ -123,6 +129,9 @@ Prítomný:
 * ...
 
 **Plán na nasl. týždeň**
+
+***
+
 
 # 31.10.2022
 Prítomný:
@@ -140,6 +149,9 @@ Prítomný:
 
 **Plán na nasl. týždeň**
 
+***
+
+
 # 07.11.2022
 Prítomný:
 
@@ -155,6 +167,8 @@ Prítomný:
 * ...
 
 **Plán na nasl. týždeň**
+
+***
 
 
 # 14.11.2022
@@ -173,6 +187,9 @@ Prítomný:
 
 **Plán na nasl. týždeň**
 
+***
+
+
 # 21.11.2022
 Prítomný:
 
@@ -188,6 +205,9 @@ Prítomný:
 * ...
 
 **Plán na nasl. týždeň**
+
+***
+
 
 # 28.11.2022
 Prítomný:
