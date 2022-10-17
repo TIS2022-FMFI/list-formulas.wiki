@@ -108,21 +108,21 @@ Prítomný: Všetci prítomni
 
 ![image](https://user-images.githubusercontent.com/114353360/196174988-56a2381d-9186-4e56-9a65-1eb63e19a393.png)
 
-Entry Template
-`# 1.1.2022`
-`Prítomný:`
+Entry Template 
+# 1.1.2022
+Prítomný:
 
-`**Plán Stretnutia:**`
-`* uno`
-`* dos`
-`* ...`
+**Plán Stretnutia:**
+* uno
+* dos
+* ...
 
-`**Riešené body:**`
-`* uno`
-  `* uno uno`
-  `* uno dos`
-`* ...`
-````
-`**Plán na nasl. týždeň**`
+**Riešené body:**
+* uno
+  * uno uno
+  * uno dos
+* ...
+
+**Plán na nasl. týždeň**
 
 
