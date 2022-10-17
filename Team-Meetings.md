@@ -105,6 +105,7 @@ Prítomný: Všetci prítomni
 * otazky na P.P. 
 
 **Plán na nasl. týždeň**
+
 ![image](https://user-images.githubusercontent.com/114353360/196174988-56a2381d-9186-4e56-9a65-1eb63e19a393.png)
 
 
