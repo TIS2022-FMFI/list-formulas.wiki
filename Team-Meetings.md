@@ -108,8 +108,39 @@ Prítomný: Všetci prítomni
 
 ![image](https://user-images.githubusercontent.com/114353360/196174988-56a2381d-9186-4e56-9a65-1eb63e19a393.png)
 
-Entry Template 
-# 1.1.2022
+# 24.10.2022
+Prítomný:
+
+**Plán Stretnutia:**
+* uno
+* dos
+* ...
+
+**Riešené body:**
+* uno
+  * uno uno
+  * uno dos
+* ...
+
+**Plán na nasl. týždeň**
+
+# 31.10.2022
+Prítomný:
+
+**Plán Stretnutia:**
+* uno
+* dos
+* ...
+
+**Riešené body:**
+* uno
+  * uno uno
+  * uno dos
+* ...
+
+**Plán na nasl. týždeň**
+
+# 07.11.2022
 Prítomný:
 
 **Plán Stretnutia:**
@@ -126,3 +157,50 @@ Prítomný:
 **Plán na nasl. týždeň**
 
 
+# 14.11.2022
+Prítomný:
+
+**Plán Stretnutia:**
+* uno
+* dos
+* ...
+
+**Riešené body:**
+* uno
+  * uno uno
+  * uno dos
+* ...
+
+**Plán na nasl. týždeň**
+
+# 21.11.2022
+Prítomný:
+
+**Plán Stretnutia:**
+* uno
+* dos
+* ...
+
+**Riešené body:**
+* uno
+  * uno uno
+  * uno dos
+* ...
+
+**Plán na nasl. týždeň**
+
+# 28.11.2022
+Prítomný:
+
+**Plán Stretnutia:**
+* uno
+* dos
+* ...
+
+**Riešené body:**
+* uno
+  * uno uno
+  * uno dos
+* ...
+
+**Plán na nasl. týždeň**
