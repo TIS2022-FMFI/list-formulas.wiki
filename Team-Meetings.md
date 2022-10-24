@@ -115,20 +115,19 @@ Prítomný: Všetci prítomni
 
 
 # 24.10.2022
-Prítomný:
+Prítomný: všetci prítmoní
 
 **Plán Stretnutia:**
-* uno
-* dos
-* ...
+* plán na ďalší týždeň (rozdelenie úloh)
 
 **Riešené body:**
-* uno
-  * uno uno
-  * uno dos
-* ...
+* prejdený návrh databázy z roku 2013
 
 **Plán na nasl. týždeň**
+* dať na kontrolu katalóg Andrejovi
+* spoločný braintstorming
+* spoznať frameworky
+* prelinkovať local LIST na kempelen DB
 
 ***
 
