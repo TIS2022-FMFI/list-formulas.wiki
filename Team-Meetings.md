@@ -138,7 +138,6 @@ Prítomný: všetci
 **Plán Stretnutia:**
 * Update aktuálnych 'in progress tasks'
 * Plánovanie návrhu
-* 
 
 **Riešené body:**
 * Rozrobené tasks
