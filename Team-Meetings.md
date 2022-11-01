@@ -156,8 +156,9 @@ https://www.inmotionhosting.com/support/server/databases/error-1064/
   *  Urobili sme analýzu návrhu, urobili si plán na prvú iteráciu návrhu a rozdelili úlohy:
 
 ![image](https://user-images.githubusercontent.com/114353360/199289020-92573e93-67e4-4612-8a8e-eaf990b18008.png)
-  *  Rozbor riešenia pre vyrobenie formuly. Doplnenie návrhu z min. týždňa kde úživateľ bude mať tlačidlá ako na https://wolframalpha.com/ pri výbere operátorov/premenných/... cez tlačidlá. Môžeme predpokladať, že učiteľ bude mať jasno čo robí a nebude skúšať limity tejto funkcionality, preto by tlačidla mohli vedieť na mieste kurzoru doplniť text so správnym uzatvorkovaním (napr. pri stlačení tlačidla '<=' sa dosadí na mieste kurzora text '( __ <= ___ )' ). Validácia by sa uskutočnila na záver pri uloženi formuly. 
-    *  Dohodli sme sa, aby s nápadom na design/implementaciu/logiku neprišiel iba jeden, pri tejto požiadavke (UI pre vyrobenie formuly) si všetci urobíme research a vyrobenie UI + implementačný návrh ('takto a takto by zadával učiteľ veci, toto a toto by sa udialo na pozadí vtedy a vtedy, našiel som takuto a takuto funkciu v codeigniter čo nam vyrobi modalne okno/menu/validaciu/...')
+  *  Rozbor riešenia pre vyrobenie formuly. Doplnenie návrhu z min. týždňa kde úživateľ bude mať tlačidlá ako na https://wolframalpha.com/ pri výbere operátorov/premenných/... cez tlačidlá. Môžeme predpokladať, že učiteľ bude mať jasno čo robí a nebude skúšať limity tejto funkcionality, preto by tlačidla mohli vedieť na mieste kurzoru doplniť text so správnym uzatvorkovaním (napr. pri stlačení tlačidla "<=" sa dosadí na mieste kurzora text "( __ <= ___ )" ). Validácia by sa uskutočnila na záver pri uloženi formuly. 
+
+    * Dohodli sme sa, aby s nápadom na design/implementaciu/logiku neprišiel iba jeden, pri tejto požiadavke (UI pre vyrobenie formuly) si všetci urobíme research a vyrobenie UI + implementačný návrh ("takto a takto by zadával učiteľ veci, toto a toto by sa udialo na pozadí vtedy a vtedy, našiel som takuto a takuto funkciu v codeigniter čo nam vyrobi modalne okno/menu/validaciu/...")
 
 ![image](https://user-images.githubusercontent.com/114353360/199289860-52b6cbca-e968-4cec-895c-ef68ac430805.png)
 
