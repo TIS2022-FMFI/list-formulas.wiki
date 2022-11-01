@@ -164,6 +164,7 @@ https://www.inmotionhosting.com/support/server/databases/error-1064/
 **Plán na nasl. týždeň**
   * Do konca víkendu spracovať prvú iteráciu návrhu, príprava základ. diagramov a štruktúry dokumentu
   * Vyriešiť chybnú inicializáciu Kempelen DB (opýtať sa na stretnutí s P.P. v stredu 9PM) + pripraviť dáta do DB
+    *  Na next team meeting vytlačiť ERD DB + požiadavky. Do ERD sa spíšu potrebne additions a nové tabuľky, z požiadaviek si vytvoríme plán pri implementácii (postupnosť, zistiť aký task blokuje iné tasks, 'naceniť' man-days a koľko ľudí do task priradiť, rozbitie tasks na menšie subtasks)
 ***
 
 
