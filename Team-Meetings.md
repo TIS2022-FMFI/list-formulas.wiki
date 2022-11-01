@@ -132,22 +132,39 @@ Prítomný: všetci prítmoní
 ***
 
 
-# 31.10.2022
-Prítomný:
+# 1.11.2022
+Prítomný: všetci
 
 **Plán Stretnutia:**
-* uno
-* dos
-* ...
+* Update aktuálnych 'in progress tasks'
+* Plánovanie návrhu
+* 
 
 **Riešené body:**
-* uno
-  * uno uno
-  * uno dos
-* ...
+* Rozrobené tasks
+  * Zapojenie Kempelen DB do local LIST
+    * Aktuálne sa správne pripajáme z lokalneho LISTu na Kempelen DB. Pri vyrobení dát v LIST sme narazili na chybu (pri otvorení Obsah>Zostavy úloh) sa zobrazi datamapper error. Po debug a research sa zistilo, že vramci MySQL sú vyhradené keywords/frázy medzi ktorými je aj 'Groups'. Pri vyrobení Kempelen DB je možné, že sa nesprávne vytvorila tabulka 'Groups' kde vznikol konflikt s vyhradeným keyword.
+
+![image](https://user-images.githubusercontent.com/114353360/199285389-9c824a3b-d07a-462f-ba0e-87bb9fdf1c4c.png)
+
+https://www.inmotionhosting.com/support/server/databases/error-1064/
+  * Naplnenie Kempelen DB
+    *  Máme dummy dáta: študentov, učiteľov, úlohy, typy zostáv, miestnosť, kurz a skupinu. Už len chýbajú zostavy úloh a ohodnotenie aby sme mali pripravené dáta pre implementáciu.
+* Plánovanie návrhu
+  *  Rozpísali sme si general outline a čo všetko potrebujeme čo najskôr urobiť:
+
+![image](https://user-images.githubusercontent.com/114353360/199288760-79c00b70-e1b3-4d00-be05-5f0f5b97becc.png)
+  *  Urobili sme analýzu návrhu, urobili si plán na prvú iteráciu návrhu a rozdelili úlohy:
+
+![image](https://user-images.githubusercontent.com/114353360/199289020-92573e93-67e4-4612-8a8e-eaf990b18008.png)
+  *  Rozbor riešenia pre vyrobenie formuly. Doplnenie návrhu z min. týždňa kde úživateľ bude mať tlačidlá ako na https://wolframalpha.com/ pri výbere operátorov/premenných/... cez tlačidlá. Môžeme predpokladať, že učiteľ bude mať jasno čo robí a nebude skúšať limity tejto funkcionality, preto by tlačidla mohli vedieť na mieste kurzoru doplniť text so správnym uzatvorkovaním (napr. pri stlačení tlačidla '<=' sa dosadí na mieste kurzora text '( __ <= ___ )' ). Validácia by sa uskutočnila na záver pri uloženi formuly. 
+    *  Dohodli sme sa, aby s nápadom na design/implementaciu/logiku neprišiel iba jeden, pri tejto požiadavke (UI pre vyrobenie formuly) si všetci urobíme research a vyrobenie UI + implementačný návrh ('takto a takto by zadával učiteľ veci, toto a toto by sa udialo na pozadí vtedy a vtedy, našiel som takuto a takuto funkciu v codeigniter čo nam vyrobi modalne okno/menu/validaciu/...')
+
+![image](https://user-images.githubusercontent.com/114353360/199289860-52b6cbca-e968-4cec-895c-ef68ac430805.png)
 
 **Plán na nasl. týždeň**
-
+  * Do konca víkendu spracovať prvú iteráciu návrhu, príprava základ. diagramov a štruktúry dokumentu
+  * Vyriešiť chybnú inicializáciu Kempelen DB (opýtať sa na stretnutí s P.P. v stredu 9PM) + pripraviť dáta do DB
 ***
 
 
