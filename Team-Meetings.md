@@ -1,5 +1,5 @@
 # 26. 9. 2022
-Prítomný: Všetci prítomní
+Prítomní: Všetci prítomní
 
 **Plán stretnutia:**
 
@@ -21,7 +21,7 @@ Dohodnutý čas stretnutí: Pondelok 13:30 Unispace
 ***
 
 # 3. 10. 2022
-Prítomný: Všetci prítomní
+Prítomní: Všetci prítomní
 
 **Plán stretnutia:**
 
@@ -60,7 +60,7 @@ Dohodnutý plán na nasledujúce týždne: Cca od 10.10. - 14.10. rozbehanie lis
 
 
 # 10. 10. 2022
-Prítomný: Timotea, Pavol, Filip
+Prítomní: Timotea, Pavol, Filip
 
 **Plán stretnutia:**
 * Katalog
@@ -93,7 +93,7 @@ Katalog
 ***
 
 # 17.10.2022
-Prítomný: Všetci prítomni
+Prítomní: Všetci prítomni
 
 **Plán stretnutia**
 * Katalog
@@ -115,7 +115,7 @@ Prítomný: Všetci prítomni
 
 
 # 24.10.2022
-Prítomný: všetci prítmoní
+Prítomní: všetci prítmoní
 
 **Plán Stretnutia:**
 * plán na ďalší týždeň (rozdelenie úloh)
@@ -133,7 +133,7 @@ Prítomný: všetci prítmoní
 
 
 # 1.11.2022
-Prítomný: všetci
+Prítomní: všetci
 
 **Plán Stretnutia:**
 * Update aktuálnych 'in progress tasks'
@@ -170,7 +170,7 @@ https://www.inmotionhosting.com/support/server/databases/error-1064/
 
 
 # 07.11.2022
-Prítomný:
+Prítomní:
 
 **Plán Stretnutia:**
 * uno
@@ -189,7 +189,7 @@ Prítomný:
 
 
 # 14.11.2022
-Prítomný:
+Prítomní:
 
 **Plán Stretnutia:**
 * uno
@@ -208,7 +208,7 @@ Prítomný:
 
 
 # 21.11.2022
-Prítomný:
+Prítomní:
 
 **Plán Stretnutia:**
 * uno
@@ -227,7 +227,7 @@ Prítomný:
 
 
 # 28.11.2022
-Prítomný:
+Prítomní:
 
 **Plán Stretnutia:**
 * uno
