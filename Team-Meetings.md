@@ -170,20 +170,31 @@ https://www.inmotionhosting.com/support/server/databases/error-1064/
 
 
 # 07.11.2022
-Prítomní:
+Prítomní: všetci
 
 **Plán Stretnutia:**
-* uno
-* dos
-* ...
+* Prebehnúť pokroky v rozdelených taskoch návrhu
+* Prejsť požiadavky a urobiť návrh zmien v DB ERD
+* Prejsť zadefinovanú štruktúru dokumentu návrhu a rozdeliť prácu
 
 **Riešené body:**
-* uno
-  * uno uno
-  * uno dos
-* ...
+* Pokroky v návrhu
+  * Prešli sme si spracovaný ER diagram súčasného LISTu, pozreli sme či naozaj všetky časti sú potrebné pre nás a či niečo nechýba. Zistili sme, že 3-5 tabuľky niesu dôležité pre náš projekt a môžeme ich vyňať, taktiež niektoré tabuľky majú 20+ premenných medzi ktorými sú aj nadbytočné premenne mimo rozsahu nášho projektu. Tu sme zvážili, že opýtame sa P.P. či môžeme naozaj použiť iba tabuľky a premenne iba vrámci scope projektu.
+  * Prešli sme si prvú iteráciu UI Mockups od Timotei. Vrámci prvej iterácie Timotea urobila viac variant riešení, nechala niektoré veci 'otvorené' aby sme prediskutovali čo by bolo ideálne riešenie. Návrhy sme prediskutovali a skončili sme s otázkami na P.P. a Andreja (ešte si dohodneme stretnutie, kde odprezentujeme všetky návrhy)
+  * Prešli sme si štruktúru dokumentácie, aktuálna štruktúra obsahuje všetko čo treba, jediné sme pridali sekciu na zadefinovanie technológii a vnútorných interfaces
+* Požiadavky a ich zapracovanie do ERD
+  * Prešli sme si jednotlivé požiadavky z katalógu požiadaviek a postupne sme prediskutovali aké zmeny by sme zapracovali do ERD (rôzné alternatívy a nasl. výber najlepšieho). Evidovali sme nedostatok, kde musíme vymyslieť spôsob zapracovania formuly do DB aby sme jednoznačne určili typ premennej pre premennu (bude custom alebo validovany string neskor pouzity priamo v SQL command). Zapracované zmeny sa vložia do grafickej podoby ERD a zvýraznia sa naše zmeny.
+![image](https://user-images.githubusercontent.com/114353360/200334524-1f540002-b517-4402-a639-f4fc04e7b1a8.png)
+
+* Prešli sme si štruktúru dokumentu a uvažovali sme na obtiažnosti jednotl. sekcii a vytvorili akýsi plán práce. Sekcia "Datovy model" a "User Interface" zostáva na Pala a Timoteu, sekcia so zadefinovaním technológii a interfaces na Lenku (+ Filip pri vytvorení semantiky štruktúry exportu a výpomoc). Posledná sekcia s UML diag. sme dohodli, že bude potrebne spoločne urobiť stretnutie s brainstorming **(stretko urobíme ešte do nasl. team meeting next pondelok)**, preto aby bola práca efektívna na next meeting, Filip spracuje analýzu systému a zapracuje draft jednotlivých diagramov, ktoré sa na dohodnutom stretku dokončia a budú pripravené na prezentáciu a poradenie sa s P.P. / Andrejom.
+
 
 **Plán na nasl. týždeň**
+* Dohodnúť stretnutie na UML brainstorming
+* Zapracovať zmeny do ERD, vyňať nepotrebné variables z tabuliek a urobiť stučné popisy tabuliek a ich variables (Pavol)
+* Zapracovať pripomienky UI Mockups, highlight pridané elementy (tlačidlá,...), urobiť popisy týchto zmien a nových okien (Timotea)
+* Pridať návrhnuté sekcie do dokumentu návrhu, vytvoriť popisy pre použité technológie a interfaces (Lenka)
+* Vytvoriť analýzu potrebné pre UML (class, sequence diagrams) a draft UML diagramov, vytvoriť návrh semantiky štruktúry pre export, pozrieť možnosti pre vygenerovanie PDF. (Filip)
 
 ***
 
