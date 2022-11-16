@@ -200,20 +200,21 @@ Prítomní: všetci
 
 
 # 14.11.2022
-Prítomní:
+Prítomní: všetci
 
 **Plán Stretnutia:**
-* uno
-* dos
-* ...
+* Prejsť si a skontrolovať zmeny v návrhu
+* Rozdeliť si zostávajúce úlohy návrhu
 
 **Riešené body:**
-* uno
-  * uno uno
-  * uno dos
-* ...
+* Dohodli sme sa na forme implementácie vzorca a spôsobu jeho ukladania
+* Analyzovali a nakresli sme drafty niektorých UML diagramov
+* Prešli sme si zmeny vo používateľskom rozhraní, databázovom ER diagrame a nových sekcií v návrhu.
 
 **Plán na nasl. týždeň**
+* Naplánovať stretnutie s Andrejom, na ktorom si prejdeme jednotlivé časti návrhu aby sme sa mohli v návrhu posunúť ďalej
+* Naštudovať a vytvoriť draft testovacích scenárov
+* Dokončiť zostávajúce UML diagramy
 
 ***
 
