@@ -213,8 +213,8 @@ Prítomní: všetci
 
 **Plán na nasl. týždeň**
 * Naplánovať stretnutie s Andrejom, na ktorom si prejdeme jednotlivé časti návrhu aby sme sa mohli posunúť ďalej
-* Naštudovať a vytvoriť draft testovacích scenárov
-* Po prediskutovaní dokončiť zostávajúce UML diagramy
+* Po stretnutí dokončiť zostávajúce úlohy v návrhu
+* Preštudovať si testovacie scenáre
 
 ***
 
