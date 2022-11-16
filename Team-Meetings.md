@@ -191,7 +191,7 @@ Prítomní: všetci
 
 **Plán na nasl. týždeň**
 * Dohodnúť stretnutie na UML brainstorming
-* Zapracovať zmeny do ERD, vyňať nepotrebné variables z tabuliek a urobiť stučné popisy tabuliek a ich variables (Pavol)
+* Zapracovať zmeny do ERD, vyňať nepotrebné variables z tabuliek a urobiť stručné popisy tabuliek a ich variables (Pavol)
 * Zapracovať pripomienky UI Mockups, highlight pridané elementy (tlačidlá,...), urobiť popisy týchto zmien a nových okien (Timotea)
 * Pridať návrhnuté sekcie do dokumentu návrhu, vytvoriť popisy pre použité technológie a interfaces (Lenka)
 * Vytvoriť analýzu potrebné pre UML (class, sequence diagrams) a draft UML diagramov, vytvoriť návrh semantiky štruktúry pre export, pozrieť možnosti pre vygenerovanie PDF. (Filip)
@@ -212,9 +212,9 @@ Prítomní: všetci
 * Prešli sme si zmeny vo používateľskom rozhraní, databázovom ER diagrame a nových sekcií v návrhu.
 
 **Plán na nasl. týždeň**
-* Naplánovať stretnutie s Andrejom, na ktorom si prejdeme jednotlivé časti návrhu aby sme sa mohli v návrhu posunúť ďalej
+* Naplánovať stretnutie s Andrejom, na ktorom si prejdeme jednotlivé časti návrhu aby sme sa mohli posunúť ďalej
 * Naštudovať a vytvoriť draft testovacích scenárov
-* Dokončiť zostávajúce UML diagramy
+* Po prediskutovaní dokončiť zostávajúce UML diagramy
 
 ***
 
