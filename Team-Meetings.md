@@ -213,7 +213,7 @@ Prítomní: všetci
 
 **Plán na nasl. týždeň**
 * Naplánovať stretnutie s Andrejom, na ktorom si prejdeme jednotlivé časti návrhu aby sme sa mohli posunúť ďalej
-* Po stretnutí dokončiť zostávajúce úlohy v návrhu
+* Po stretnutí si rozdeliť a dokončiť zostávajúce úlohy v návrhu 
 * Preštudovať si testovacie scenáre
 
 ***
