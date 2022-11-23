@@ -219,7 +219,7 @@ Prítomní: všetci
 ***
 
 
-# 21.11.2022
+# 23.11.2022
 Prítomní: všetci
 
 **Plán Stretnutia:**
