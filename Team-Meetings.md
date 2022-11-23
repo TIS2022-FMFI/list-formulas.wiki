@@ -220,21 +220,25 @@ Prítomní: všetci
 
 
 # 21.11.2022
-Prítomní:
+Prítomní: všetci
 
 **Plán Stretnutia:**
-* uno
-* dos
-* ...
+* GUI - prebrať potrebné zmeny
+* rozdelenie úloh
 
 **Riešené body:**
-* uno
-  * uno uno
-  * uno dos
-* ...
+* GUI
+  * pridať textarea na zadavanie mimimálneho počtu bodov
+  * opýtať sa P. Petroviča na export - štruktúra + upravovanie typu zostavy úloh
 
 **Plán na nasl. týždeň**
-
+* sekvenčný diagram - export (Filip)
+* sekvenčný diagram - formula + vyhodnotenie (Filip)
+* class diagram + component (Lenka)
+* upraviť návrh GUI (Tima)
+* research wkhtmltopdf (Tima) 
+* dokončenie testovacích scenárov (Paľo)
+* plán implementácie (spolu na stretnutí)
 ***
 
 
