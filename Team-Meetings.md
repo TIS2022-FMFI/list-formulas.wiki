@@ -268,22 +268,22 @@ Prítomní: všetci
   * vytvorenie tinyMCE (konfigurácia) ^
   * pridat buttony - prepojit ich - html templates - konektor  - html responce 
 
-  * 1. uprava db min, zapocitavanie do suctu
-  * 1. tinyMCE 
-  * 1. vytovernie operandov ((+,-,...) triedy) 
-  * 2. zafarbenie zelenou min body v ucitelskej tabulke
-  * 2. uprava okna min
-  * 2. uprava okna zapocitavanie suctu 
-  * 2. Uprava vytvorenia typu zostavy (formular)
-  * 2. Vytvorit okno na upravu typu zostavy
-  * 2. uprava vytvorenia zostavy uloh (priradit realny typ)
-  * 3. validácia formuly
-  * 3. poslat formulu na backend a ulozit
-  * 4. vyhodnotenie formuly (funkcia vypocet v triedach)
-  * 4. build formuly na backend
-  * 5. solutions.php edit (vytvorit inštancie, mapu sučtu bodov, vyhodnotiť samotnu formulu)
-  * 5. vyhodnotenie (študentské okno)
-  * 6. export
+1. uprava db min, zapocitavanie do suctu
+1. tinyMCE 
+1. vytovernie operandov ((+,-,...) triedy) 
+2. zafarbenie zelenou min body v ucitelskej tabulke
+2. uprava okna min
+2. uprava okna zapocitavanie suctu 
+2. Uprava vytvorenia typu zostavy (formular)
+2. Vytvorit okno na upravu typu zostavy
+2. uprava vytvorenia zostavy uloh (priradit realny typ)
+3. validácia formuly
+3. poslat formulu na backend a ulozit
+4. vyhodnotenie formuly (funkcia vypocet v triedach)
+4. build formuly na backend
+5. solutions.php edit (vytvorit inštancie, mapu sučtu bodov, vyhodnotiť samotnu formulu)
+5. vyhodnotenie (študentské okno)
+6. export
 
 **Plán na nasl. týždeň**
 * to čo sme nestihli, preriešime na stretnutí v stredu 20:00, na ktorom sa dohodneme aj na našich individuálnych úlohách
