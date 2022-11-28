@@ -243,17 +243,47 @@ Prítomní: všetci
 
 
 # 28.11.2022
-Prítomní:
+Prítomní: všetci
 
 **Plán Stretnutia:**
-* uno
-* dos
-* ...
+* vybrať tool na export pdf
+* plán implementácie
+* UML class diagram
 
 **Riešené body:**
-* uno
-  * uno uno
-  * uno dos
-* ...
+* tool na export
+  * zo štyroch sme výber zúžili na dve možnosti (opýtať sa P. Petroviča)
+* vznikla prvotná verzia plánu návrhu, ešte bude možno potrebovať úpravu:
+
+  * Započítavanie bodov typu zostavy - uprava db - uprava selectov kde sa zobrazuje sucet
+  * Uprava vytvorenia typu zostavy 
+  * Vytvorit okno na upravu typu zostavy
+  * uprava vytvorenia zostavy uloh (priradit realny typ)
+  * formula
+  * Min počet bodov - uprava db - vytvorenie + uprava okno edit
+  * Zobrazovanie min počtu bodov - bud konstanta alebo prepocet max poctu
+  * zobrazenie virt. typu zostavy - vyhodnotenie 
+  * zobrazenie dosiahnuteho poctu min bodov v ucitelskom rozhrani - edit tabulky - solutions.php 
+  * pridanie stlpcov do tabulky - sekvencny vyhodnotenie 
+  * vytvorenie tinyMCE (konfigurácia) ^
+  * pridat buttony - prepojit ich - html templates - konektor  - html responce 
+
+  * 1. uprava db min, zapocitavanie do suctu
+  * 1. tinyMCE 
+  * 1. vytovernie operandov ((+,-,...) triedy) 
+  * 2. zafarbenie zelenou min body v ucitelskej tabulke
+  * 2. uprava okna min
+  * 2. uprava okna zapocitavanie suctu 
+  * 2. Uprava vytvorenia typu zostavy (formular)
+  * 2. Vytvorit okno na upravu typu zostavy
+  * 2. uprava vytvorenia zostavy uloh (priradit realny typ)
+  * 3. validácia formuly
+  * 3. poslat formulu na backend a ulozit
+  * 4. vyhodnotenie formuly (funkcia vypocet v triedach)
+  * 4. build formuly na backend
+  * 5. solutions.php edit (vytvorit inštancie, mapu sučtu bodov, vyhodnotiť samotnu formulu)
+  * 5. vyhodnotenie (študentské okno)
+  * 6. export
 
 **Plán na nasl. týždeň**
+* to čo sme nestihli, preriešime na stretnutí v stredu 20:00, na ktorom sa dohodneme aj na našich individuálnych úlohách
