@@ -253,7 +253,7 @@ Prítomní: všetci
 **Riešené body:**
 * tool na export
   * zo štyroch sme výber zúžili na dve možnosti (opýtať sa P. Petroviča)
-* vznikla prvotná verzia plánu návrhu, ešte bude možno potrebovať úpravu:
+* vznikla prvotná verzia plánu implementácie, ešte bude možno potrebovať úpravu:
 
 ![image](https://user-images.githubusercontent.com/99983872/204342057-18c82987-3056-4e01-879a-7fbf77765a28.png)
 
