@@ -260,3 +260,20 @@ Prítomní: všetci
 
 **Plán na nasl. týždeň**
 * to čo sme nestihli, preriešime na stretnutí v stredu 20:00, na ktorom sa dohodneme aj na našich individuálnych úlohách
+
+
+# 30.11.2022
+Prítomní: všetci
+
+**Plán Stretnutia:**
+* to čo sme nestíhli naposledy
+  * UML class diagram
+
+**Riešené body:**
+  * prešli sme si triedny diagram 
+
+**Plán na nasl. týždeň**
+  * kontrola testovacích scénarov + UI zobrazovanie zapocitavanie typu (Tima)
+  * kontrola návrhu + pokec ku komponent diagram (Paľo)
+  * uprava DB (Filip)
+  * dokončit class diagram + operand class (Lenka)
