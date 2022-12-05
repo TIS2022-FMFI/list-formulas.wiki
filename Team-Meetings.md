@@ -291,14 +291,13 @@ Prítomní: všetci
 **Riešené body:**
   * Návrh
     * Prešli sme si návrh tried pre formulu, tu sme zistili že bude veľa duplicitného kódu a tiež sme potrebovali niekde zahrnúť zapojenie konštant a premenných do formúl. Vymyslel sa nový návrh, ktorý neskôr chceme odkonzultovať s P.P. a požiadať o jeho input na problematiku s návrhom
-
-![image](https://user-images.githubusercontent.com/114353360/205637192-90b8b041-0180-4c03-9e2f-ef3cbf233d74.png)
-
-
     * Plán implementácie sme dotiahli do finálnej podoby
     * Dokument návrhu je pripravený na odoslanie klientovi hneď po dohodnutí štruktúre tried a po pridaní Class Diagram
   * Migrácia
     * File na zbehnutie migrácie je pripravený, je potrebné od P.P. sa dozvedieť jednak ako prebieha migrácia (je nieco potrebne okrem vykonanie prikazu update_database?), taktiež je potrebné sa opýtať ako sa dá overiť či migrácia zbehla úspešne
+
+
+![image](https://user-images.githubusercontent.com/114353360/205637192-90b8b041-0180-4c03-9e2f-ef3cbf233d74.png)
 
 **Plán na nasl. týždeň**
 * Filip
