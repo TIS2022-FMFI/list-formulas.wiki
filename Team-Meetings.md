@@ -277,3 +277,42 @@ Prítomní: všetci
   * kontrola návrhu + pokec ku komponent diagram (Paľo)
   * uprava DB (Filip)
   * dokončit class diagram + operand class (Lenka)
+
+# 05.12.2022
+Prítomní: všetci
+
+**Plán Stretnutia:**
+* Dokončenie návrhu
+  * Class Diagram
+  * Plán implementácie
+* Migrácia update
+* Rozdelenie úloh
+
+**Riešené body:**
+  * Návrh
+    * Prešli sme si návrh tried pre formulu, tu sme zistili že bude veľa duplicitného kódu a tiež sme potrebovali niekde zahrnúť zapojenie konštant a premenných do formúl. Vymyslel sa nový návrh, ktorý neskôr chceme odkonzultovať s P.P. a požiadať o jeho input na problematiku s návrhom
+
+![image](https://user-images.githubusercontent.com/114353360/205637192-90b8b041-0180-4c03-9e2f-ef3cbf233d74.png)
+
+
+    * Plán implementácie sme dotiahli do finálnej podoby
+    * Dokument návrhu je pripravený na odoslanie klientovi hneď po dohodnutí štruktúre tried a po pridaní Class Diagram
+  * Migrácia
+    * File na zbehnutie migrácie je pripravený, je potrebné od P.P. sa dozvedieť jednak ako prebieha migrácia (je nieco potrebne okrem vykonanie prikazu update_database?), taktiež je potrebné sa opýtať ako sa dá overiť či migrácia zbehla úspešne
+
+**Plán na nasl. týždeň**
+* Filip
+  * Vykonanie a kontrola migrácie
+  * Implementácia a konfigurácia TinyMCE editor pre formula
+* Lenka
+  * Class Diagram + class files definition
+  * Úprava zobrazenia súčtov bodov (zobraziť iba tie, ktoré sa započítavajú do final. súčtu)
+  * Úprava dropdown v okne create/edit zostava (ponúka má obsahovať iba reálne typy)
+* Timotea
+  * Úprava študentského a učiteľského rozhrania
+    * Zobrazovanie minimum pre typ (student iba info, ucitel zafarbenie policka v tabulke na zeleno ak dosiahol minimum)
+    * Zobrazenie info pre student ci sa typ zostavy zapocitava do final. súčtu
+* Pavol
+  * Edit formulára na create typu zostavy úloh a pridanie button na edit
+  * Vytvorenie view (nové modálne okno) pre edit typu zostavy
+
